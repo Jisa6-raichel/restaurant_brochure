@@ -1,0 +1,418 @@
+* {
+  margin: 0;
+}
+.page1 {
+  height: 100vh;
+  background-image: url(images/burger.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+header a {
+  color: beige;
+  text-decoration: none;
+  position: sticky;
+  top: 0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  height: 10%;
+  background-color: green;
+}
+h1 {
+  font-size: 40px;
+}
+nav {
+  display: flex;
+  gap: 20px;
+  font-size: 25px;
+}
+icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.icons i {
+  font-size: 20px;
+}
+button {
+  background-color: orange;
+  border: none;
+  border-radius: 30px;
+  padding: 10px;
+}
+
+article {
+  height: 90%;
+  width: 80%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  align-items: center;
+}
+main {
+  height: 100%;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+main p {
+  font-size: 20px;
+}
+h2 {
+  font-size: 50px;
+}
+
+.page2 {
+  height: 100vh;
+}
+
+.menu {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+.menu h1 {
+  font-size: 48px;
+  color: #1d2144;
+  margin-bottom: 10px;
+}
+.menu p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.items {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+.items button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 25px;
+  background: #fff;
+  color: #1d2144;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+card {
+  background: #fff;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background: #f8f8f8;
+}
+.card-content {
+  background: #1d2144;
+  color: #fff;
+  padding: 25px;
+  text-align: left;
+}
+.card-content h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.card-content p {
+  font-size: 14px;
+  color: #ddd;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffd84d;
+}
+.order-btn {
+  background: #c9f31d;
+  color: #1d2144;
+  border: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+}
+.page3 {
+  min-height: auto;
+  padding: 60px 20px;
+  margin-top: 40px;
+  background: #fffdf6;
+  clear: both;
+}
+.page2,
+.page3 {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.booking-area {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+.booking-heading {
+  font-size: 25px;
+  font-family: cursive;
+  color: #2f2f6d;
+  margin-bottom: 20px;
+}
+.booking-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 18px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+.footer_section {
+  background-color: #222831;
+  color: #ffffff;
+  padding: 90px 0 30px 0;
+  text-align: center;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.footer_columns {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.footer_col {
+  flex: 1;
+  min-width: 250px;
+  padding: 0 15px;
+  margin-bottom: 30px;
+}
+
+h3 {
+  font-family: "Dancing Script", cursive;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.footer_logo {
+  font-size: 38px;
+}
+
+p {
+  line-height: 1.6;
+  color: #dbdbdb;
+}
+
+.contact_link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact_link a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.contact_link a i {
+  margin-right: 5px;
+}
+
+.contact_link a:hover {
+  color: #ffbe33;
+}
+
+.footer_social {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.footer_social a {
+  width: 35px;
+  height: 35px;
+  background-color: #ffffff;
+  color: #222831;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 5px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.footer_social a:hover {
+  background-color: #ffbe33;
+  color: #ffffff;
+}
+
+.footer_info {
+  border-top: 1px solid #444;
+  padding-top: 20px;
+}
+
+.footer_info p {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+    padding-bottom: 5px;
+    width: 100%;
+  }
+  article,
+  main {
+    width: 90%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+  }
+}
+@media (max-width: 400px) {
+  article,
+  main {
+    width: 90%;
+    height: auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .card img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 850px) {
+  .page3 {
+    margin-top: 50px;
+    padding-top: 60px;
+  }
+
+  .booking-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 850px) {
+  .booking-content {
+    grid-template-columns: 1fr;
+  }
+
+  .page3 {
+    margin-top: 60px;
+    padding: 50px 20px;
+  }
+
+  .booking-heading {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 576px) {
+  .page3 {
+    margin-top: 80px;
+    padding: 40px 15px;
+  }
+  .booking-area {
+    padding: 0;
+  }
+  .booking-heading {
+    font-size: 20px;
+    text-align: center;
+  }
+  .booking-form input,
+  .booking-form select {
+    padding: 12px;
+    font-size: 14px;
+  }
+  .booking-btn {
+    width: 100%;
+    max-width: 100%;
+    font-size: 14px;
+  } /* Prevent previous images from overlapping */
+  .card img,
+  .menu-grid img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+} 
+@media (max-width: 400px) {
+  .page3 {
+    margin-top: 100px;
+    padding: 30px 10px;
+  }
+  .booking-heading {
+    font-size: 18px;
+  }
+  .booking-form input,
+  .booking-form select {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+
+  
+@media (max-width:900px) {
+
+.page2 {height: auto;}
+
+}
